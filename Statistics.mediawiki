@@ -2,17 +2,17 @@
 {|
 !Ore !! Mining Level !! Hardness !! Resistance !! Light !! Veins per chunk !! Max Vein Size !! Min - Max Spawn Height !! Drops
 |-
-| Argonite Ore || 3 || 5.0 || 30.0 || 0 || 5 || 4 || 1 - 128 || 1 raw argonite
+| Argonite Ore || 3 || 5.0 || 30.0 || 0 || 10 || 6 || 1 - 128 || 1 raw argonite
 |-
-| Ashstone Ore || 3 || 5.0 || 30.0 || 0 || 5 || 4 || 1 - 128 || 1 ashstone gem
+| Ashstone Ore || 3 || 5.0 || 30.0 || 0 || 10 || 5 || 1 - 128 || 1 ashstone gem
 |-
-| Dragonstone Ore || 3 || 5.0 || 30.0 || 0 || 5 || 4 || 1 - 128 || 1 dragonstone gem
+| Dragonstone Ore || 3 || 5.0 || 30.0 || 0 || 7 || 5 || 1 - 128 || 1 dragonstone gem
 |-
-| Fyrite Ore || 2 || 3.0 || 30.0 || 0 || 5 || 4 || 1 - 128 || 1 raw fyrite
+| Fyrite Ore || 2 || 3.0 || 30.0 || 0 || 10 || 6 || 1 - 128 || 1 raw fyrite
 |-
-| Illumenite Ore || 2 || 1.0 || 30.0 || 15 || 5 || 4 || 1 - 128 || 1 raw illumenite
+| Illumenite Ore || 2 || 1.0 || 30.0 || 15 || 5 || 10 || 1 - 128 || 1 raw illumenite
 |-
-| Malachite Ore || 2 || 3.0 || 30.0 || 0 || 5 || 4 || 1 - 128 || 1 raw malachite
+| Malachite Ore || 2 || 3.0 || 30.0 || 0 || 10 || 7 || 1 - 128 || 1 raw malachite
 |}  
 Mining levels: N/A=no pick needed, 0=wooden pick, 1=stone pick, 2=iron pick, 3=diamond pick 4+=netherite/modded picks.  
 
