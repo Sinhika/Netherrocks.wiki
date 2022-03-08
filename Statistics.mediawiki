@@ -20,17 +20,17 @@ Mining levels: N/A=no pick needed, 0=wooden pick, 1=stone pick, 2=iron pick, 3=d
 {|
 !Block !! Mining Level !! Hardness !! Resistance !! Light !! Drops
 |-
-| Argonite Block || 3 || 20.0 || 100.0 || 0 || itself
+| Argonite Block || 3 || 7.0 || 72.0 || 0 || itself
 |-
-| Ashstone Block || 3 || 20.0 || 100.0 || 0 || itself
+| Ashstone Block || 3 || 7.0 || 1200.0 || 0 || itself
 |-
-| Dragonstone Block || 2 || 20.0 || 100.0 || 0 || itself
+| Dragonstone Block || 2 || 10.0 || 1200.0 || 0 || itself
 |-
-| Fyrite Block || 2 || 20.0 || 100.0 || 0 || itself
+| Fyrite Block || 2 || 7.0 || 72.0 || 0 || itself
 |-
-| Illumenite Block || 2 || 20.0 || 100.0 || 0 || itself
+| Illumenite Block || 2 || 7.0 || 72.0 || 15 || itself
 |-
-| Malachite Block || 2 || 20.0 || 100.0 || 0 || itself
+| Malachite Block || 2 || 7.0 || 72.0 || 0 || itself
 |}
 Raw metal blocks, bars, bricks, stairs, doors and brick slabs generally have the same stats as metal blocks.
 
@@ -38,7 +38,17 @@ Raw metal blocks, bars, bricks, stairs, doors and brick slabs generally have the
 {|
 ! Material !! Harvest Level !! Uses !! Efficiency !! Attk Dmg !! Enchantability !! Repair Material
 |-
-| Onyx || 4 || 3280 || 10.0 || 5.0 || 15 || onyx gem
+| Argonite || Netherite || 1300 || 8.0 || 3.0 || 18 || argonite ingot
+|-
+| Ashstone || Diamond || 900 || 16.0 || 2.0 || 7 || ashstone gem
+|-
+| Dragonstone || Netherite+ || 4000 || 10.0 || 8.0 || 27 || dragonstone gem
+|-
+| Fyrite || Diamond || 150 || 8.0 || 4.0 || 7 || fyrite ingot
+|-
+| Illumenite || Diamond || 700 || 8.0 || 4.0 || 15 || illumenite ingot
+|-
+| Malachite || Diamond || 700 || 9.0 || 3.0 || 39 || illumenite ingot
 |}
 
 ==Armor==
