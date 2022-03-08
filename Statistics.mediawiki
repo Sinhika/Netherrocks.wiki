@@ -14,13 +14,23 @@
 |-
 | Dragonstone Ore || 3 || 7.0 || 3.0 || 0 || 5 || 4 || 1 - 128 || 1 dragonstone gem
 |}  
-Mining levels: N/A=no pick needed, 0=wooden pick, 1=stone pick, 2=iron pick, 3=diamond pick 4+=modded picks.  
+Mining levels: N/A=no pick needed, 0=wooden pick, 1=stone pick, 2=iron pick, 3=diamond pick 4+=netherite/modded picks.  
 
 ==Blocks==
 {|
 !Block !! Mining Level !! Hardness !! Resistance !! Light !! Drops
 |-
-| Onyx Block || 3 || 20.0 || 100.0 || 0 || itself
+| Fyrite Block || 2 || 20.0 || 100.0 || 0 || itself
+|-
+| Illumenite Block || 2 || 20.0 || 100.0 || 0 || itself
+|-
+| Malachite Block || 2 || 20.0 || 100.0 || 0 || itself
+|-
+| Argonite Block || 3 || 20.0 || 100.0 || 0 || itself
+|-
+| Ashstone Block || 3 || 20.0 || 100.0 || 0 || itself
+|-
+| Dragonstone Block || 2 || 20.0 || 100.0 || 0 || itself
 |}
 Raw metal blocks, bars, bricks, stairs, doors and brick slabs generally have the same stats as metal blocks.
 
