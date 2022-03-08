@@ -1,6 +1,7 @@
-# Netherrocks
+# Netherrocks Overview
 
-Currently just capturing AlxndrGr8st's original descriptions before the old forum post goes poof.
+Netherrocks adds 6 more ores to the base game that are found only in the Nether: **Argonite**, **Ashstone, Dragonstone, Fyrite, Illumenite**, and **Malachite**. Each ore has its own unique properties, armor and tool sets, and more. Dragonstone, ashstone, and argonite range from tough to extremely tough. Fyrite is a metal of heat and fire; fyrite tools set things on fire or cook them, while fyrite armor protects the wearer from lava. Illumenite glows brightly, and an illumenite sword lets you see in darkness for a short time when you attack someone, and may blind your target briefly. Malachite armor is very light, and lets you jump higher, while malachite swords are poisonous to their targets.
+<s>Currently just capturing AlxndrGr8st's original descriptions before the old forum post goes poof.</s>
 
 ## Argonite Ore
 
@@ -12,7 +13,7 @@ Argonite tools are a slightly more-enchantable version of diamond that you can g
 
 Ashstone is a grey ore which can be hard to tell apart from regular netherrack. However, if speed is your preference over all else, getting your hands on some Ashstone will make you very, very happy. It cannot be made into armour, though.  
 
-Sporting a speed of double that of diamond, Ashstone tools are blazingly fast. However, their weakness is a low enchantability and relatively low number of uses. If you have a few spare XP levels lying around though, there is no reason to not attempt to gain an Unbreaking enchantment on some Ashstone tools, though.  
+Sporting a speed of double that of diamond, Ashstone tools are blazingly fast. However, their weakness is a low enchantability and relatively low number of uses. If you have a few spare XP levels lying around though, there is no reason to not attempt to gain an Unbreaking or Mending enchantment on some Ashstone tools, though.  
 
 ## Dragonstone Ore
 
@@ -32,7 +33,7 @@ As of Version 1.4.7.1, the Fyrite Sword can now be made from Fyrite Ingots. This
 
 As of Version 1.6.2A, the Fyrite Pickaxe can now be made, which auto smelts anything you mine that has a smelting recipe. Should work with other mods too.
 
-As of version 1.14.4 or thereabouts, the Fyrite Shovel can be made, which auto-smelts anything you dig up that can be smelted. Excellent for turning beaches into glass.
+As of version 1.14.4 or thereabouts, the Fyrite Shovel can be made, which auto-smelts anything you dig up that can be smelted. Excellent for turning beaches into glass. Likewise, the Fyrite Axe, which turns trees into charcoal as you cut them down!
 
 ## Illumenite Ore
 
@@ -52,6 +53,7 @@ Armour made from Malachite is nothing exciting, providing about the same defense
 
 ## Nether Furnace
 
-As of version 1.2.5, Netherrocks includes nether furnaces! These furnaces smelt things ~twice~ as fast as normal furnaces, but can only burn Fyrite Ingots, fyrite items, or netherrack. Each netherrack lasts for about a fifth of the time of a lava bucket, but you can stack them up in the furnace as fuel.  
+As of version 1.2.5, Netherrocks includes nether furnaces! These furnaces smelt things ~twice~ as fast as normal furnaces, but can only burn Fyrite Ingots, fyrite items, or netherrack. Each netherrack lasts for about a fifth of the time of a lava bucket, but you can stack them up in the furnace as fuel.  As of version 1.16.5 or so, nether blast furnaces and nether smokers exist, which are twice as fast as normal blast furnaces and smokers.
 
 The crafting recipe is similar to a normal furnace, but using Netherrack instead of cobblestone, and with a flint and steel in the middle, like so:
+![](https://github.com/Sinhika/Netherrocks/blob/1.18/images/crafting_nether_furnace.png?raw=true)
