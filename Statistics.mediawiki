@@ -1,0 +1,41 @@
+==Ores==
+{|
+!Ore !! Mining Level !! Hardness !! Resistance !! Light !! Veins per chunk !! Max Vein Size !! Min - Max Spawn Height !! Drops
+|-
+| Fyrite Ore || 2 || 7.0 || 3.0 || 0 || 5 || 4 || 1 - 128 || 1 raw fyrite
+|-
+| Illumenite Ore || 2 || 7.0 || 3.0 || 0 || 5 || 4 || 1 - 128 || 1 raw illumenite
+|-
+| Malachite Ore || 2 || 7.0 || 3.0 || 0 || 5 || 4 || 1 - 128 || 1 raw malachite
+|-
+| Argonite Ore || 3 || 7.0 || 3.0 || 0 || 5 || 4 || 1 - 128 || 1 raw argonite
+|-
+| Ashstone Ore || 3 || 7.0 || 3.0 || 0 || 5 || 4 || 1 - 128 || 1 ashstone gem
+|-
+| Dragonstone Ore || 3 || 7.0 || 3.0 || 0 || 5 || 4 || 1 - 128 || 1 dragonstone gem
+|}  
+Mining levels: N/A=no pick needed, 0=wooden pick, 1=stone pick, 2=iron pick, 3=diamond pick 4+=modded picks.  
+
+==Blocks==
+{|
+!Block !! Mining Level !! Hardness !! Resistance !! Light !! Drops
+|-
+| Onyx Block || 3 || 20.0 || 100.0 || 0 || itself
+|}
+Raw metal blocks, bars, bricks, stairs, doors and brick slabs generally have the same stats as metal blocks.
+
+==Tools==
+{|
+! Material !! Harvest Level !! Uses !! Efficiency !! Attk Dmg !! Enchantability !! Repair Material
+|-
+| Onyx || 4 || 3280 || 10.0 || 5.0 || 15 || onyx gem
+|}
+
+==Armor==
+{|
+! !! !! !! !! colspan="4" | Defense
+|-
+! Material !! Durability !! Enchantability !! Toughness !! Feet !! Legs !! Chest !! Head
+|-
+| Onyx || 45 || 15 || 2.0 || 5 || 6 || 8 || 5
+|}
