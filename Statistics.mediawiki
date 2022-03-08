@@ -1,6 +1,6 @@
 ==Ores==
 {|
-!Ore !! Mining Level !! Hardness !! Resistance !! Light !! Veins per chunk !! Max Vein Size !! Min - Max Spawn Height !! Drops
+! Ore !! Mining Level !! Hardness !! Resistance !! Light !! Veins per chunk !! Max Vein Size !! Min - Max Spawn Height !! Drops
 |-
 | Argonite Ore || 3 || 5.0 || 30.0 || 0 || 10 || 6 || 1 - 128 || 1 raw argonite
 |-
@@ -68,33 +68,33 @@ Raw metal blocks, bars, bricks, stairs, doors and brick slabs generally have the
 
 ==Nether Furnace Fuels==
 {|
-! Item !! #Items Smelted
-|~
+!Item !! #Items Smelted
+|-
 | Netherrack || 1 Item
-|~
+|-
 | Blaze Powder || 6 items
-|~
+|-
 | Blaze Rod || 12 items
-|~
+|-
 | Fyrite Ingot || 40 items
-|~
+|-
 | Raw Fyrite || 40 items
-|~
+|-
 | Fyrite Nugget || 4.44 items
-|~
+|-
 | Fyrite Block || 400 items
-|~
+|-
 | Raw Fyrite Block || 400 items
-|~
+|-
 | Fyrite Bricks || 400 items
-|~
+|-
 | Fyrite Brick Stairs || 400 items
-|~
+|-
 | Fyrite Brick Slab || 200 items
-|~
+|-
 | Fyrite Door || 200 items
-|~
+|-
 | Fyrite Dust || 20 items
-|~
+|-
 | Fyrite Tools || 13.3 items
 |}
