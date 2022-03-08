@@ -2,17 +2,17 @@
 {|
 !Ore !! Mining Level !! Hardness !! Resistance !! Light !! Veins per chunk !! Max Vein Size !! Min - Max Spawn Height !! Drops
 |-
-| Fyrite Ore || 2 || 7.0 || 3.0 || 0 || 5 || 4 || 1 - 128 || 1 raw fyrite
+| Argonite Ore || 3 || 5.0 || 30.0 || 0 || 5 || 4 || 1 - 128 || 1 raw argonite
 |-
-| Illumenite Ore || 2 || 7.0 || 3.0 || 0 || 5 || 4 || 1 - 128 || 1 raw illumenite
+| Ashstone Ore || 3 || 5.0 || 30.0 || 0 || 5 || 4 || 1 - 128 || 1 ashstone gem
 |-
-| Malachite Ore || 2 || 7.0 || 3.0 || 0 || 5 || 4 || 1 - 128 || 1 raw malachite
+| Dragonstone Ore || 3 || 5.0 || 30.0 || 0 || 5 || 4 || 1 - 128 || 1 dragonstone gem
 |-
-| Argonite Ore || 3 || 7.0 || 3.0 || 0 || 5 || 4 || 1 - 128 || 1 raw argonite
+| Fyrite Ore || 2 || 3.0 || 30.0 || 0 || 5 || 4 || 1 - 128 || 1 raw fyrite
 |-
-| Ashstone Ore || 3 || 7.0 || 3.0 || 0 || 5 || 4 || 1 - 128 || 1 ashstone gem
+| Illumenite Ore || 2 || 1.0 || 30.0 || 15 || 5 || 4 || 1 - 128 || 1 raw illumenite
 |-
-| Dragonstone Ore || 3 || 7.0 || 3.0 || 0 || 5 || 4 || 1 - 128 || 1 dragonstone gem
+| Malachite Ore || 2 || 3.0 || 30.0 || 0 || 5 || 4 || 1 - 128 || 1 raw malachite
 |}  
 Mining levels: N/A=no pick needed, 0=wooden pick, 1=stone pick, 2=iron pick, 3=diamond pick 4+=netherite/modded picks.  
 
@@ -20,17 +20,17 @@ Mining levels: N/A=no pick needed, 0=wooden pick, 1=stone pick, 2=iron pick, 3=d
 {|
 !Block !! Mining Level !! Hardness !! Resistance !! Light !! Drops
 |-
-| Fyrite Block || 2 || 20.0 || 100.0 || 0 || itself
-|-
-| Illumenite Block || 2 || 20.0 || 100.0 || 0 || itself
-|-
-| Malachite Block || 2 || 20.0 || 100.0 || 0 || itself
-|-
 | Argonite Block || 3 || 20.0 || 100.0 || 0 || itself
 |-
 | Ashstone Block || 3 || 20.0 || 100.0 || 0 || itself
 |-
 | Dragonstone Block || 2 || 20.0 || 100.0 || 0 || itself
+|-
+| Fyrite Block || 2 || 20.0 || 100.0 || 0 || itself
+|-
+| Illumenite Block || 2 || 20.0 || 100.0 || 0 || itself
+|-
+| Malachite Block || 2 || 20.0 || 100.0 || 0 || itself
 |}
 Raw metal blocks, bars, bricks, stairs, doors and brick slabs generally have the same stats as metal blocks.
 
