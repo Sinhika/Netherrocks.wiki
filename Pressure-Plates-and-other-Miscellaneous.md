@@ -1,4 +1,20 @@
 # Netherrocks Pressure Plates
-
 First introduced in 1.18.2-TBD. In general, metal pressure plates act like either iron or gold pressure plates with some variances; stone pressure plates act like vanilla stone pressure plates with some quirks.
 
+## Argonite Pressure Plate
+A heavy weighted pressure plate (acts like gold pressure plate) with a slow rebound--turns off after 20 ticks/1 second.
+
+## Ashstone Pressure Plate
+A stone-type pressure plate with a very slow rebound--turns off after 40 ticks/2 seconds.
+
+## Dragonstone Pressure Plate
+A stone-type pressure plate with a fast rebound--turns off after 10 ticks/ 0.5 seconds.
+
+## Malachite Pressure Plate
+A normal light weighted pressure plate (acts like iron pressure plate)--turns off after 20 ticks/1 second.
+
+## Illumenite Pressure Plate
+A light weighted pressure plate that is a light source. Turns off after 20 ticks/1 second.
+
+## Fyrite Pressure Plate
+A light weighted pressure plate that sets whatever triggered it on fire. Turns off after 10 ticks / 0.5 seconds.
