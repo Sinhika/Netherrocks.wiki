@@ -56,3 +56,5 @@ As of version 1.2.5, Netherrocks includes nether furnaces! These furnaces smelt 
 
 The crafting recipe is similar to a normal furnace, but using Netherrack instead of cobblestone, and with a flint and steel in the middle, like so:
 ![](https://github.com/Sinhika/Netherrocks/blob/1.18/images/crafting_nether_furnace.png?raw=true)
+
+At some point (1.16.5? 1.15? 1.17?), we added the nether blast furnace and the nether smoker. 
