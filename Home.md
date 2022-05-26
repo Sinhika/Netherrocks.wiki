@@ -14,6 +14,10 @@ Ashstone is a grey ore which can be hard to tell apart from regular netherrack. 
 
 Sporting a speed of double that of diamond, Ashstone tools are blazingly fast. However, their weakness is a low enchantability and relatively low number of uses. If you have a few spare XP levels lying around though, there is no reason to not attempt to gain an Unbreaking or Mending enchantment on some Ashstone tools, though.  
 
+### Ashstone "ghast_ore" Ore
+
+As of 1.18.2, version 4.1.3.0, Netherrocks now has a special option for peaceful mode. Set "EnableAshstoneGhastOre" = true in the config file (default is false), and the "Ashstone Ore" that generates in the Nether is actually its evil clone, Ghast Ore. Ghast Ore looks exactly like Ashstone Ore, and for the most part, behaves exactly like it, including dropping Ashstone Gems when mined. However, when mined adjacent to lava, it will drop ghast tears instead, and if you can obtain "Ashstone" (Ghast) Ore blocks, say by using silk touch, then 8 blocks of Ashstone (Ghast) Ore can be combined with a lava bucket in the crafting table to make ghast tears. (Silk touch mining of Ashstone (Ghast) Ore may not yet be implemented, though.) Please note that already-existing Ashstone Ore will not turn into Ghast Ore just because you change the config setting; only newly-generated Ashstone will be Ghast Ore. Thank you to Wuppy29, whose old mod Peaceful Pack inspired this feature.
+
 ## Dragonstone Ore
 
 Dragonstone is the ultimate ore for this mod, having a huge number of uses (4000!!!) and a nice enchantability, alongside a speed slightly faster than diamond. If you spend enough time in the nether to find a decent amount of Dragonstone ore, you freakin' deserve it! Dragonstone is the second ore that can be made into both tools and armour. Also, it's red. Minecraft has ALWAYS needed red ores. You will see just how awesome it looks :P  Mining dragonstone ore drops a dragonstone gem, and is affected by Fortune.
