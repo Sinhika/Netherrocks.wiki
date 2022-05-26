@@ -50,11 +50,3 @@ Malachite tools are fairly fast, the same as diamond tools, but have only half t
 
 Armour made from Malachite is nothing exciting, providing about the same defense as that of iron, however, like with the tools, if you enchant your Malachite armour you will be more than happy to wear it around like a king.  
 
-## Nether Furnace
-
-As of version 1.2.5, Netherrocks includes nether furnaces! These furnaces smelt things ~twice~ as fast as normal furnaces, but can only burn Fyrite Ingots, fyrite items, or netherrack. Each netherrack lasts for about a fifth of the time of a lava bucket, but you can stack them up in the furnace as fuel.  As of version 1.16.5 or so, nether blast furnaces and nether smokers exist, which are twice as fast as normal blast furnaces and smokers.
-
-The crafting recipe is similar to a normal furnace, but using Netherrack instead of cobblestone, and with a flint and steel in the middle, like so:
-![](https://github.com/Sinhika/Netherrocks/blob/1.18/images/crafting_nether_furnace.png?raw=true)
-
-At some point (1.16.5? 1.15? 1.17?), we added the nether blast furnace and the nether smoker. 
