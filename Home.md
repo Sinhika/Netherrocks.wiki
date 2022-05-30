@@ -50,7 +50,7 @@ As of Version 1.4.7.1, the Illumenite Sword can now be made using Illumenite Ing
 
 Malachite ore is greenish in colour and sports one of the highest spawn rates of the Netherrocks. Malachite would be an average or if it weren't for its extremely high enchantability, the highest of all the ores from Minecraft, SimpleOres and Netherrocks. Malachite is one of only two of these ores that can be made into both tools and armour. Mining malachite ore drops a piece of raw malachite, and is affected by Fortune.
 
-Malachite tools are fairly fast, the same as diamond tools, but have only half the number of uses. Make good use of their superb enchantability, though, and you will have found yourself a tool that no other material can stand against.  
+Malachite tools are fairly fast, the same as diamond tools, but have only half the number of uses. Make good use of their superb enchantability, though, and you will have found yourself a tool that no other material can stand against. Malachite weapons are mildly poisonous.
 
-Armour made from Malachite is nothing exciting, providing about the same defense as that of iron, however, like with the tools, if you enchant your Malachite armour you will be more than happy to wear it around like a king.  
+Armour made from Malachite is nothing exciting, providing about the same defense as that of iron, however, like with the tools, if you enchant your Malachite armour you will be more than happy to wear it around like a king. It's very lightweight, allowing you to jump two blocks instead of one.
 
