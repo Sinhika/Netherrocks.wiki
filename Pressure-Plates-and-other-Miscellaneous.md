@@ -1,6 +1,8 @@
 # Netherrocks Pressure Plates
 First introduced in 1.18.2-4.1.2.4. In general, metal pressure plates act like either iron or gold pressure plates with some variances; stone pressure plates act like vanilla stone pressure plates with some quirks.
 
+![Netherrocks doors & pressure plates](https://raw.githubusercontent.com/Sinhika/Netherrocks/1.19/images/nether_doors_and_pressureplates.png)  
+
 ## Argonite Pressure Plate
 A heavy weighted pressure plate (acts like gold pressure plate) with a slow rebound--turns off after 20 ticks/1 second.
 
