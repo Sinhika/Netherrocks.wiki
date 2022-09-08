@@ -2,6 +2,8 @@
 
 Netherrocks adds 6 more ores to the base game that are found only in the Nether: **Argonite**, **Ashstone, Dragonstone, Fyrite, Illumenite**, and **Malachite**. Each ore has its own unique properties, armor and tool sets, and more. Dragonstone, ashstone, and argonite range from tough to extremely tough. Fyrite is a metal of heat and fire; fyrite tools set things on fire or cook them, while fyrite armor protects the wearer from lava. Illumenite glows brightly, and an illumenite sword lets you see in darkness for a short time when you attack someone, and may blind your target briefly. Malachite armor is very light, and lets you jump higher, while malachite swords are poisonous to their targets.
 
+![Netherrock Ores](https://raw.githubusercontent.com/Sinhika/Netherrocks/1.19/images/netherrocks_ores_small.png "Netherrock Ores")  
+
 ## Argonite Ore
 
 Argonite is essentially a Nether form of diamond. Being very similar, it has an upper hand over diamond only in its enchantability. It does, however, lose ground in the fact that it can only be made into tools.  Mining argonite ore drops a raw argonite piece, and is affected by Fortune.
