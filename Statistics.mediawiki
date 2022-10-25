@@ -53,9 +53,9 @@ Raw metal blocks, bars, bricks, stairs, doors and brick slabs generally have the
 
 ==Armor==
 {|
-! !! !! !! !! colspan="4" | Defense
+! !! !! !! !! colspan="4" !! Defense !! Special Features rowspan="2"
 |-
-! Material !! Durability !! Enchantability !! Toughness !! Feet !! Legs !! Chest !! Head
+! Material !! Durability !! Enchantability !! Toughness !! Feet !! Legs !! Chest !! Head || 
 |-
 | Fyrite || 5 || 7 || 0.0 || 3 || 4 || 5 || 3
 |-
