@@ -53,17 +53,17 @@ Raw metal blocks, bars, bricks, stairs, doors and brick slabs generally have the
 
 ==Armor==
 {|
-! !! !! !! !! colspan="4" | Defense !! Special Features | rowspan="2"
+! !! !! !! !! colspan="4" | Defense !! Special 
 |-
-! Material !! Durability !! Enchantability !! Toughness !! Feet !! Legs !! Chest !! Head !! 
+! Material !! Durability !! Enchantability !! Toughness !! Feet !! Legs !! Chest !! Head !! Features
 |-
-| Fyrite || 5 || 7 || 0.0 || 3 || 4 || 5 || 3
+| Fyrite || 5 || 7 || 0.0 || 3 || 4 || 5 || 3 || Set Bonus: No fire/lava damage
 |-
-| Malachite || 16 || 39 || 0.0 || 2 || 4 || 4 || 2
+| Malachite || 16 || 39 || 0.0 || 2 || 4 || 4 || 2 || Set Bonus: Jump 2 blocks instead of 1
 |-
-| Illumenite || 12 || 15 || 0.0 || 3 || 5 || 5 || 4
+| Illumenite || 12 || 15 || 0.0 || 3 || 5 || 5 || 4 || Set Bonus: No fall damage
 |-
-| Dragonstone || 48 || 27 || 2.0 || 3 || 7 || 9 || 3
+| Dragonstone || 48 || 27 || 2.0 || 3 || 7 || 9 || 3 || N/A
 |}
 
 ==Nether Furnace Fuels==
