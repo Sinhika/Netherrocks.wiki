@@ -16,4 +16,4 @@ Instead, there are only a few fuels they can use.
 * Blaze Powder: Smelts 8 items each.
 * Fyrite Tools: smelt 26 or 27 items each.
 
-Additional nether fuel items that yield as much as fyrite tools can be added via datapack.
+As of 1.20.6, additional nether furnace fuel items can be added via datapack. The datamap in 'data/netherrocks/data_maps/item/nether_furnace_fuels.json' is patterned on vanilla Minecraft's 'furnace_fuels.json' datamap, and can be added to or removed from in the same fashion.
