@@ -31,6 +31,10 @@ Dragonstone tools have a lot of uses, a decent speed and a nice enchantability. 
 
 The armour made of Dragonstone is the most coveted armour in all of Skyrim... I mean Minecraft. Gather enough Dragonstone to craft it, and all will bow before you. Possessing a staggeringly high damage reduction value, this armour is pure awesome.  
 
+### 1.20.6 and later
+
+Dragonstone gear as of 1.20.6 is created in the smithing table; it requires a Dragonstone Upgrade Template, a piece of Netherite gear, and a dragonstone gem. Dragonstone Upgrade Templates can sometimes be found in chests in Bastion Remnants, and can be copies much the same way a Netherite Upgrade Template can. The downside is you have to make Netherite gear; the upside is it takes much fewer dragonstone gems than previously. Dragonstone shears are still made the traditional way, with two dragonstone gems in a Crafting Table.
+
 ## Fyrite Ore
 
 Fyrite ore is fairly rare, but if you can find it, it comes in very handy.  
