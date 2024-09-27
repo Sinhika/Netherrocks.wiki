@@ -10,12 +10,13 @@ In general, most settings are fine as is, and should only be tweaked if you are 
 * Weapon/Tool stats - shouldn't need changing by the average user.
 
 
-# Changeable via Datapacks
+# Changeable via Data Packs
 
 * Nether Furnace Fuels - added via datamap. See description under "Nether Furnaces" page.
 * Ore generation - all my ores are added via standard neoforge biome_modifier JSONs, and can be modified by same.
 * Tags - There are tags you may want to add stuff from other mods to, such as "incorrect_for_diamond_tool" and "incorrect_for_netherite_tool", and "needs_netherite_tool", "incorrect_for_dragonstone_tool" and "needs_dragonstone_tool". Later SimpleOres add-ons will be adding to those tags.
-
+* Mod items in Chests - turned on or off via config file, but _what_ is in the chests can be modified by data pack.
+* Recipes - for quite some time, all recipes have been data packs.
 
 # Changeable by Resource Packs
 
